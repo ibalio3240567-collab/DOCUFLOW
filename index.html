@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111e4b">
+    <title>DOCUFLOW | SSD Portal</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <aside class="sidebar">
+      <header class="brand">
+        <img
+          class="brand-seal"
+          src="letran-seal.png"
+          alt="Colegio de San Juan de Letran seal"
+        >
+        <div class="brand-copy">
+          <h1>DOCU<span>FLOW</span></h1>
+          <small>LETRAN CALAMBA · SSD PORTAL</small>
+        </div>
+      </header>
+
+      <nav id="nav" aria-label="Primary navigation"></nav>
+
+      <footer class="sidebar-footer">Capstone demonstration · v1.0</footer>
+    </aside>
+
+    <main class="app-main">
+      <header class="topbar">
+        <b id="crumb">Dashboard</b>
+        <div class="topbar-actions">
+          <label for="role" class="visually-hidden">User role</label>
+          <select id="role">
+            <option>SSD Administrator</option>
+            <option>RSO Officer</option>
+            <option>Student</option>
+          </select>
+          <button type="button" onclick="go('Notifications')">
+            Notifications <span id="count"></span>
+          </button>
+        </div>
+      </header>
+
+      <section id="view" aria-live="polite"></section>
+    </main>
+
+    <dialog id="modal">
+      <form id="form" method="dialog">
+        <h2 id="mt"></h2>
+        <div id="fields"></div>
+        <div class="actions">
+          <button type="button" onclick="modal.close()">Cancel</button>
+          <button class="primary" type="submit">Save</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
